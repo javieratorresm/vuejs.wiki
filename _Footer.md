@@ -1,1 +1,2 @@
-Javiera Saez- Javiera Torres USACH 2017
+Javiera Saez- Javiera Torres 
+Sistemas Distribuidos - USACH 2017
