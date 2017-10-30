@@ -2,9 +2,12 @@ Vue (pronunciado / vjuː /, como ver) es un marco progresivo para construir inte
 A diferencia de otros marcos monolíticos, Vue está diseñado desde cero para ser adoptable incrementalmente.
 La biblioteca central está enfocada solo en la capa de visualización, y es fácil de seleccionar e integrar con otras bibliotecas o proyectos existentes. Por otro lado, Vue también es perfectamente capaz de impulsar sofisticadas aplicaciones de una sola página cuando se utiliza en combinación con herramientas modernas y bibliotecas de soporte.
 
-Para instalar Vue.js es recomendado utilizar npm de la siguiente manera:
+Para instalar Vue.js es recomendado tener npm primero de la siguiente manera:
+`sudo npm install`
 
-`$ npm install vue`
+Luego procedemos a instalar Vue con npm de la siguiente manera:
+
+`$ sudo npm install vue`
 
 Con Vue.js podemos crear proyectos de diferentes tipos. 
 Para la forma sencilla basta con ejecutar:
