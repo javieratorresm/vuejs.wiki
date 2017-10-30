@@ -24,3 +24,25 @@ new Vue({
 ```
 Es decir después de haber creado mi componente app, le asigno una función que hará algo luego de que dicho componente sea creado. Este componente puede pasar mensajes desde mi vista a mi data declarada sin problemas. 
 
+# Nuestro caso
+
+Para nuestro caso especifico, Vue presenta la visualización básica de un buscador, sin embargo la interacción desde el buscador con palabas simples hacia el backend y la base de datos es lo que nos  interesa.
+
+Particularmente en el componente App del archivo main.js se declara una variable data,con origin, un string que recibira la consulta y la guardara en un query en el body, el cual sera enviado como un post a la dirección _http://localhost/rest/books/word_ que corresponde a la base de datos de los libros, obtenida mediante el backend.
+```
+new Vue({
+  el: '#app',
+
+  data: {
+       message: ' ',
+       origin:''
+        },
+methods:{
+	post: function(){
+    this.$http.post('http://localhost/rest/books/word', {query: this.message}).then (response => {
+  	   console.log(response.data);
+       this.origin = response.data
+    });
+  }}
+})
+```
